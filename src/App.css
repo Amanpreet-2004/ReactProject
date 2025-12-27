@@ -1,0 +1,489 @@
+
+
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  padding: 25px 60px;
+}
+
+
+.logo {
+  font-family: 'Pacifico', cursive;
+  font-weight: 300;
+  color: rgb(224, 158, 43);
+  font-size: 36px;
+}
+.nav-links a {
+  color: white;              
+  text-decoration: none;     
+  font-size: 18px;
+  font-weight: 500;
+  transition: color 0.3s ease;
+}
+
+
+.nav-links a:hover {
+  color: rgb(224, 158, 43); 
+}
+
+.nav-links {
+  list-style: none;
+  display: flex;
+  gap: 30px;
+}
+
+.nav-links li {
+   
+  color: white;
+  font-size: 18px;
+  font-weight: 500;
+  cursor: pointer;
+}
+
+.nav-links li:hover {
+  color: rgb(224, 158, 43);
+}
+
+
+.nav-actions {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+
+.nav-actions img {
+  width: 25px;
+  height: 25px;
+  cursor: pointer;
+}
+
+.nav-actions img:hover {
+  transform: scale(1.2);
+  transition: 0.3s;
+}
+
+.nav-actions button {
+  padding: 10px 20px;
+  background-color: rgb(224, 158, 43);
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* HERO SECTION */
+.bgimg {
+  position: relative;
+  background-image: url("https://wallpapercave.com/wp/wp4056193.jpg");
+  height: 100vh;
+background-size: 100% 100%;
+  background-repeat: no-repeat;
+  background-position: center;
+  padding: 0 20px;
+}
+
+.hero {
+  text-align: left;
+  margin-left: 150px;
+    padding-top: 60px;
+}
+.hero .text {
+  color: rgb(224, 158, 43);
+  font-size: 50px;
+  font-weight: 300;
+  font-family: 'Pacifico', cursive;
+  margin-bottom: 20px;
+}
+
+.hero p {
+  color: white;
+
+  font-size: 20px;
+   margin-bottom: 30px;
+  max-width: 600px;
+}
+
+.btn1 {
+  padding: 10px 20px;
+  background-color: rgb(224, 158, 43);
+  border: none;
+  border-radius: 5px;
+  color: white;
+  font-size: 16px;
+  font-weight: 600;
+  cursor: pointer;
+}
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .navbar {
+    flex-direction: column;
+    gap: 15px;
+    padding: 20px;
+  }
+
+  .nav-links {
+    flex-direction: column;
+    gap: 10px;
+  }
+
+  .nav-actions {
+    gap: 10px;
+  }
+
+  .hero .text {
+    font-size: 32px;
+  }
+
+  .hero p {
+    font-size: 16px;
+  }
+
+  .btn1 {
+    font-size: 14px;
+    padding: 8px 16px;
+  }
+}
+
+@media (min-width: 769px) and (max-width: 1024px) {
+  .navbar {
+    padding: 20px 30px;
+  }
+
+  .hero .text {
+    font-size: 42px;
+  }
+
+  .hero p {
+    font-size: 18px;
+    max-width: 500px;
+  }
+  .bgimg{
+    background-size: 100% 100%;
+
+  }
+
+  .btn1 {
+    font-size: 15px;
+    padding: 9px 18px;
+  }
+} 
+@media (max-width: 480px) {
+  .hero {
+    margin-left: 20px;
+    padding-top: 40px;
+  }
+}
+.about-section{
+    padding: 60px 20px;
+    text-align: center;
+   /* background-color:#222831 ; */
+}
+.About{
+    display: flex;
+    gap: 40px;
+    align-items: center;
+    justify-content: center;
+}
+img{
+    width: 600px;
+}
+.Text{
+    max-width: 500px;
+    font-size: 22px;
+    font-family: 'Pacifico', cursive;
+    font-weight: 200;
+   
+}
+.Offers{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 70px;
+}
+.off1{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    height: 200px;
+    width: 400px;
+    background-color:#222831 ;
+    color: white;
+    gap: 25px;
+}
+
+.off2{
+       display: flex;
+    justify-content: center;
+    align-items: center;
+    border: 2px solid black;
+    background-color:#222831 ;
+    height: 200px;
+    width: 400px;
+    color: white;
+    gap: 25px;
+}
+span{
+    font-size: 30px;
+    color: rgb(224, 158, 43);
+    font-weight: 200;
+}
+.off2,.off1{
+    h3{
+        font-size: 20px;
+        font-family: 'Pacifico', cursive;
+        font-weight: 300;
+    }
+    button{
+        padding: 10px 20px;
+        background-color: rgb(224, 158, 43);
+        border-radius: 5px;
+        color: white;
+        font-size: 16px;
+        font-weight: 600;
+        cursor: pointer;
+       
+    }
+}
+.off2 img{
+    border-radius: 80px;
+    border: 7px solid rgb(224, 158, 43);
+    height: 150px;
+    width: 150px;
+  
+}
+.off2 img:hover, .off1 img:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+    cursor:pointer ;
+}
+.off1 img{
+    border-radius: 80px;
+    border: 7px solid rgb(224, 158, 43);
+    height: 150px;
+    width: 150px;
+}
+.menu-section{
+    padding: 60px 20px;
+    text-align: center;
+   /* background-color:#222831 ; */
+}
+.menu-section h1{
+    font-family: 'Pacifico', cursive;
+    font-weight: 200;
+    font-size: 36px;
+}
+ul{
+    list-style: none;
+    display: flex;
+    justify-content:center;
+    align-items: center;
+    gap: 60px;
+    margin-top: 30px;
+    font-family: Georgia, 'Times New Roman', Times, serif;
+    font-size: 18px;
+}
+ul li:hover{
+    padding: 10px 20px;
+     background-color:#222831 ;
+    color: white;
+    border-radius: 30px;
+    cursor:pointer;
+    transition: 0.8s;
+    
+}
+.cart{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    margin-top: 60px;
+
+}
+.cart1{
+    border:none;
+    height: auto;
+    width: 350px;
+    background-color:#222831 ;
+    color: white;
+   
+}
+.Image{
+    width: 100%;
+    height: 230px;
+    background-color:#F1F2F3;
+    border-radius: 0px 0px 0px 45px;
+}
+.Image img{
+    width: 130px;
+    height: 130px;
+    margin-top: 50px;
+  
+}
+.cart1 h3{
+    font-family: 'Pacifico', cursive;
+    font-weight: 200;
+    font-size: 26px;
+    margin-top: 18px;
+}
+.cart1 p{
+    padding: 0px 10px;
+    font-size: 18px;
+    margin-top: 10px;
+    margin-bottom: 15px;
+    font-weight: 200;
+}
+.Image1{
+    width: 100%;
+    height: 230px;
+    background-color:#F1F2F3;
+    border-radius: 0px 0px 0px 45px;
+}
+.Image1 img{
+    width: 130px;
+    height: 130px;
+    margin-top: 50px;
+  
+}
+.Image img:hover, .Image1 img:hover, .Image2 img:hover{
+    transform: scale(1.1);
+    transition: 0.3s;
+    cursor:pointer ;
+}
+.Image2{
+    width: 100%;
+    height: 230px;
+    background-color:#F1F2F3;
+    border-radius: 0px 0px 0px 45px;
+}
+.Image2 img{
+    width: 130px;
+    height: 130px;
+    margin-top: 50px;
+  
+}
+.price-cart{
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    margin-bottom: 20px;
+}
+.btn2{
+    margin-top: 40px;
+    padding: 12px 24px;
+    background-color: rgb(224, 158, 43);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-size: 18px;
+    font-weight: 600;
+    cursor: pointer;
+}
+.contact{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+
+}
+input,select,textarea{
+    padding: 10px;
+    width: 450px;
+    border-radius: 10px;
+    border: 1px solid black;
+    font-size: 16px;
+    font-family: Arial, sans-serif;
+    margin-top: 20px;
+}
+.Map{
+    iframe{
+        border: none;
+        border-radius: 20px;
+        width: 500px;
+        height: 350px;
+    }
+}
+ .btn3{
+    margin-top: 24px;
+    padding: 10px 30px;
+    background-color: rgb(224, 158, 43);
+    border: none;
+    border-radius: 20px;
+    color: white;
+    font-size: 16px;
+    cursor: pointer;
+}
+.Form-section h1{
+    font-family: 'Pacifico', cursive;
+    font-weight: 200;
+    font-size: 36px;
+}
+.Footer-section{
+    background-color: #222831;
+    color: white;
+    text-align: center;
+    padding: 20px;
+    margin-top: 40px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 100px;
+
+}
+.one h3{
+    font-family: 'Pacifico', cursive;
+    font-weight: 200;
+    font-size: 26px;
+}
+.one address,p,phone,email{
+    margin-top: 10px;
+    font-size: 20px;
+    font-weight: 200;
+}
+.two h3{
+    font-family: 'Pacifico', cursive;
+    font-weight: 200;
+    font-size: 26px;
+}
+.three h3{
+    font-family: 'Pacifico', cursive;
+    font-weight: 200;
+    font-size: 26px;
+}
+.social{
+    text-align: center;
+    background-color: #222831;
+}
+.social img{
+    width: 30px;
+    height: 30px;
+    margin: 0 10px;
+    cursor: pointer;
+}
+.social img:hover{
+    transform: scale(1.2);
+    transition: 0.3s;
+}
+.social h3{
+    color: white;
+    font-family: 'Pacifico', cursive;
+    font-weight: 200;
+    font-size: 26px;
+}
+.nav-links{
+    cursor: pointer;
+    
+}
